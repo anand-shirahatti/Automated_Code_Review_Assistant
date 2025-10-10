@@ -1,10 +1,10 @@
-# ☕ Automated Java Project Code Review Assistant
+# 🌍 Universal Automated Code Review Assistant
 
-A sophisticated Multi-Agent System built with CrewAI that automatically analyzes entire Java projects for quality metrics, style violations, complexity issues, and documentation coverage. The system provides comprehensive project-wide code reviews with cross-file consistency analysis and architectural insights.
+A sophisticated Multi-Agent System built with CrewAI that automatically analyzes projects in multiple programming languages for quality metrics, style violations, complexity issues, and documentation coverage. The system provides comprehensive project-wide code reviews with cross-language consistency analysis and architectural insights.
 
 ## 📋 Problem Statement
 
-Code reviews are essential for maintaining software quality, but they can be time-consuming and inconsistent when done manually. This project addresses the challenge of providing comprehensive, consistent, and professional code reviews for Java applications. The system automates the tedious aspects of code review while ensuring that critical quality metrics are analyzed systematically, helping development teams maintain high code standards and catch issues early in the development process.
+Code reviews are essential for maintaining software quality, but they can be time-consuming and inconsistent when done manually. This project addresses the challenge of providing comprehensive, consistent, and professional code reviews for applications written in multiple programming languages. The system automates the tedious aspects of code review while ensuring that critical quality metrics are analyzed systematically, helping development teams maintain high code standards and catch issues early in the development process across different languages and frameworks.
 
 ## 🛠️ Tech Stack
 
@@ -17,37 +17,37 @@ Code reviews are essential for maintaining software quality, but they can be tim
 
 ### The Crew (Agents)
 
-**Linter Agent - Style & Convention Enforcer**
-- **Role**: Analyzes Java code for style violations and formatting issues
-- **Goal**: Ensure code follows Java coding standards and best practices
-- **Backstory**: An experienced Java developer with 5+ years of backend development experience, passionate about clean, readable code
+**Universal Linter Agent - Multi-Language Style & Convention Enforcer**
+- **Role**: Analyzes code for style violations and formatting issues across multiple programming languages
+- **Goal**: Ensure code follows language-specific coding standards and best practices
+- **Backstory**: An experienced developer with 5+ years of experience across multiple programming languages, passionate about clean, readable code
 
-**Complexity Agent - Architectural Analyst**
-- **Role**: Measures function complexity and architectural issues
+**Universal Complexity Agent - Multi-Language Architectural Analyst**
+- **Role**: Measures function complexity and architectural issues across different languages
 - **Goal**: Identify methods that violate clean code principles and need refactoring
-- **Backstory**: A senior Java architect with extensive experience in enterprise backend development, expert in SOLID principles
+- **Backstory**: A senior software architect with extensive experience across multiple languages, expert in SOLID principles and language-specific patterns
 
-**Documentation Agent - Javadoc Validator**
-- **Role**: Ensures comprehensive Javadoc coverage and quality
-- **Goal**: Validate API documentation completeness and clarity
-- **Backstory**: A technical writer and Java developer with expertise in API design and documentation
+**Universal Documentation Agent - Multi-Language Documentation Validator**
+- **Role**: Ensures comprehensive documentation coverage and quality across different languages
+- **Goal**: Validate API documentation completeness and clarity using language-specific standards
+- **Backstory**: A technical writer and developer with expertise in API design and documentation across multiple programming languages
 
 **Summary Agent - Review Report Synthesizer**
 - **Role**: Compiles findings into a comprehensive, prioritized report
 - **Goal**: Create actionable, professional code review reports
-- **Backstory**: A senior Java team lead with extensive code review experience, expert at synthesizing technical feedback
+- **Backstory**: A senior team lead with extensive code review experience across multiple languages, expert at synthesizing technical feedback
 
 ### The Process (Tasks & Workflow)
 
-**Project Analysis Mode:**
-- **T1: Project Style Check** (Linter Agent) - Analyzes style consistency across all files
-- **T2: Project Complexity Analysis** (Complexity Agent) - Evaluates architecture and cross-file complexity
-- **T3: Project Documentation Validation** (Documentation Agent) - Checks documentation coverage across project
-- **T4: Project Review Synthesis** (Summary Agent) - Creates comprehensive project-wide report
+**Multi-Language Project Analysis Mode:**
+- **T1: Multi-Language Style Check** (Universal Linter Agent) - Analyzes style consistency across all languages
+- **T2: Multi-Language Complexity Analysis** (Universal Complexity Agent) - Evaluates architecture and cross-language complexity
+- **T3: Multi-Language Documentation Validation** (Universal Doc Agent) - Checks documentation coverage across all languages
+- **T4: Multi-Language Review Synthesis** (Summary Agent) - Creates comprehensive project-wide report
 
 **Workflow Process:**
 ```
-Java Code/Project Input
+Multi-Language Code/Project Input
        ↓
    ┌─────────────────────────────────────┐
    │        Parallel Analysis            │
@@ -63,7 +63,8 @@ Java Code/Project Input
    │         T4: Final Report            │
    └─────────────────────────────────────┘
        ↓
-   CODE_REVIEW_REPORT.md / PROJECT_CODE_REVIEW_REPORT.md
+   MULTI_LANGUAGE_CODE_REVIEW_REPORT.md
+   / [LANGUAGE]_CODE_REVIEW_REPORT.md
 ```
 
 ### The Outcome
@@ -95,6 +96,26 @@ This project uses a Multi-Agent System instead of a single monolithic AI call fo
 6. **Maintainability**: Changes to one agent's logic don't affect others, making the system easier to maintain and update.
 
 7. **Project Analysis**: The system can analyze entire Java projects with multiple files, providing cross-file consistency analysis and project-wide architectural insights.
+
+## 🌍 Supported Programming Languages
+
+The Universal Code Review Assistant supports the following programming languages and frameworks:
+
+### Core Languages
+- **Java** - Javadoc, Spring, Hibernate, Maven, Gradle
+- **Python** - PEP 8, Django, Flask, FastAPI, pytest
+- **JavaScript** - JSDoc, React, Vue, Angular, Node.js
+- **TypeScript** - JSDoc with TypeScript, Angular, React, Vue
+- **C#** - XML Documentation, .NET, ASP.NET, Entity Framework
+- **C++** - Doxygen, Google C++ Style Guide
+- **Go** - Go Doc Comments, Effective Go
+- **Rust** - Rust Doc Comments, Cargo
+
+### Additional Features
+- **Automatic Language Detection** - Detects programming languages in your project
+- **Framework Detection** - Identifies frameworks and tools used
+- **Cross-Language Analysis** - Analyzes projects with multiple languages
+- **Language-Specific Standards** - Applies appropriate coding standards for each language
 
 ## 🚀 How to Run
 
@@ -132,84 +153,104 @@ This project uses a Multi-Agent System instead of a single monolithic AI call fo
 
 ### Execution
 
-**Run the project analysis system:**
+**Run the universal code review system:**
 ```bash
-python main.py
+python main_universal.py
 ```
 
 **Example usage:**
 ```bash
-# For project analysis  
-python main.py
+# For multi-language project analysis  
+python main_universal.py
 # Enter project directory or press Enter for examples directory
+# Choose analysis type: All languages, Specific language, or Show supported languages
+```
+
+**Legacy Java-only analysis:**
+```bash
+python main.py
+# For Java-specific analysis (backward compatibility)
 ```
 
 ### Expected Output
 
 After execution, you will find:
-- `reports/PROJECT_CODE_REVIEW_REPORT.md` - Project analysis report
+- `reports/MULTI_LANGUAGE_CODE_REVIEW_REPORT.md` - Multi-language project analysis report
+- `reports/[LANGUAGE]_CODE_REVIEW_REPORT.md` - Language-specific analysis reports
 - Console output showing the analysis progress
-- Final summary with quality scores and issue counts
+- Final summary with quality scores and issue counts across all languages
 
 ## 📊 Analysis Features
 
-### Style Analysis (Linter Agent)
-- ✅ Naming convention compliance (camelCase vs PascalCase)
-- ✅ Code formatting and indentation
-- ✅ Unused import detection
-- ✅ Final variable usage recommendations
-- ✅ Brace style consistency
-- ✅ Cross-file naming consistency (Project mode)
+### Multi-Language Style Analysis (Universal Linter Agent)
+- ✅ Language-specific naming conventions (camelCase, snake_case, PascalCase)
+- ✅ Code formatting and indentation per language standards
+- ✅ Import/Include statement organization
+- ✅ Unused import detection across languages
+- ✅ Language-specific style guidelines (PEP 8, Google Style, etc.)
+- ✅ Cross-language consistency analysis
+- ✅ Framework-specific conventions
 
-### Complexity Analysis (Complexity Agent)
-- ✅ Cyclomatic complexity calculation
-- ✅ Method length analysis
+### Multi-Language Complexity Analysis (Universal Complexity Agent)
+- ✅ Language-specific cyclomatic complexity calculation
+- ✅ Method/Function length analysis per language
 - ✅ Nesting depth assessment
 - ✅ Single Responsibility Principle violations
-- ✅ Code duplication detection
-- ✅ Project architecture assessment (Project mode)
-- ✅ Package dependency analysis (Project mode)
+- ✅ Code duplication detection across languages
+- ✅ Language-specific architectural patterns
+- ✅ Cross-language dependency analysis
+- ✅ Performance and memory management concerns
 
-### Documentation Analysis (Documentation Agent)
-- ✅ Javadoc coverage percentage
-- ✅ @param and @return tag completeness
+### Multi-Language Documentation Analysis (Universal Documentation Agent)
+- ✅ Language-specific documentation standards (Javadoc, Docstrings, JSDoc, etc.)
+- ✅ Parameter and return value documentation completeness
 - ✅ API contract documentation quality
-- ✅ Missing documentation identification
-- ✅ Cross-file documentation consistency (Project mode)
-- ✅ Package-level documentation gaps (Project mode)
+- ✅ Missing documentation identification across languages
+- ✅ Cross-language documentation consistency
+- ✅ Framework-specific documentation requirements
 
-### Report Synthesis (Summary Agent)
-- ✅ Issue prioritization (Critical/Major/Minor)
-- ✅ Actionable recommendations
-- ✅ Code examples for improvements
-- ✅ Professional report formatting
-- ✅ Executive summary with overall score
-- ✅ Project-wide refactoring recommendations (Project mode)
+### Multi-Language Report Synthesis (Summary Agent)
+- ✅ Issue prioritization (Critical/Major/Minor) across all languages
+- ✅ Language-specific actionable recommendations
+- ✅ Code examples for improvements per language
+- ✅ Professional report formatting with language sections
+- ✅ Executive summary with overall project score
+- ✅ Cross-language refactoring recommendations
+- ✅ Framework-specific improvement suggestions
 
 ## 📁 Project Structure
 
 ```
-Automated_Code_Review_Assistant/
+Universal_Code_Review_Assistant/
 ├── agents/                           # AI Agent definitions
-│   ├── linter_agent.py              # Style & Convention Enforcer
-│   ├── complexity_agent.py           # Architectural Analyst
-│   ├── documentation_agent.py        # Javadoc Validator
-│   └── summary_agent.py             # Review Synthesizer
-├── tasks/                           # Task definitions
-│   └── analysis_tasks.py            # Single file & project tasks
-├── examples/                        # Sample Java project
-│   └── com/example/                 # Structured Java package
-│       ├── model/                   # Entity classes
-│       ├── repository/              # Data access layer
-│       ├── service/                 # Business logic layer
-│       └── dto/                     # Data Transfer Objects
+│   ├── universal_linter_agent.py    # Multi-Language Style Enforcer
+│   ├── universal_complexity_agent.py # Multi-Language Architectural Analyst
+│   ├── universal_documentation_agent.py # Multi-Language Doc Validator
+│   ├── summary_agent.py             # Review Synthesizer
+│   ├── security_agent.py            # Security Analysis Expert
+│   ├── performance_agent.py          # Performance Analysis Expert
+│   ├── test_coverage_agent.py       # Test Coverage Analysis Expert
+│   ├── dependency_agent.py          # Dependency Analysis Expert
+│   └── api_design_agent.py          # API Design Analysis Expert
+├── examples/                        # Sample projects
+│   ├── com/example/                 # Java example project
+│   │   ├── model/                   # Entity classes
+│   │   ├── repository/              # Data access layer
+│   │   ├── service/                 # Business logic layer
+│   │   └── dto/                     # Data Transfer Objects
+│   └── multi_language_example.py    # Multi-language examples
 ├── reports/                         # Generated reports
-│   ├── CODE_REVIEW_REPORT.md       # Single file analysis
-│   └── PROJECT_CODE_REVIEW_REPORT.md # Project analysis
-├── project_analyzer.py              # Project structure analysis
-├── config.py                       # Configuration settings
-├── main.py                         # Enhanced main entry point
+│   ├── COMPREHENSIVE_MULTI_LANGUAGE_CODE_REVIEW_REPORT.md # Comprehensive multi-language
+│   ├── COMPREHENSIVE_[LANGUAGE]_CODE_REVIEW_REPORT.md # Comprehensive single language
+│   ├── MULTI_LANGUAGE_CODE_REVIEW_REPORT.md # Basic multi-language
+│   └── [LANGUAGE]_CODE_REVIEW_REPORT.md # Basic single language
+├── language_detector.py             # Language detection system
+├── multi_language_analyzer.py       # Multi-language project analyzer
+├── coding_standards.py              # Coding standards database
+├── config_universal.py              # Universal configuration
+├── main_universal.py                # Universal main entry point
 ├── requirements.txt                 # Python dependencies
+├── AGENT_SUMMARY.md                 # Agent capabilities summary
 └── README.md                       # This file
 ```
 
